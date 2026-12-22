@@ -1,12 +1,33 @@
-# Hi, I'm Ishan Nayak
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:7c3aed,100:f97316&height=190&section=header&text=Ishan%20Nayak&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Android%20and%20full-stack%20developer%20%C2%B7%20Founder%20of%20IshanX%20Studio&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Ishan Nayak, Android and full-stack developer, founder of IshanX Studio" />
+</p>
 
-**Android and full-stack developer from Bhubaneswar, India. Founder of IshanX Studio.**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=560&lines=I+build+Android+apps%2C+backends+and+bots;I+ship+everything+from+my+phone;Termux+%2B+GitHub+Actions%2C+no+laptop;Open+to+freelance+work" alt="I build Android apps, backends and bots. I ship everything from my phone." />
+</p>
 
-I build Android apps, backends, payment flows and Telegram bots, and I ship all of it from my phone with Termux and GitHub Actions. No laptop needed.
+<p align="center">
+  <a href="https://ishanxstudio.in"><img src="https://img.shields.io/badge/IshanX%20Studio-ishanxstudio.in-f97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://t.me/ISHANX_OFFICIAL"><img src="https://img.shields.io/badge/Telegram-@ISHANX__OFFICIAL-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/ishan-nayak"><img src="https://img.shields.io/badge/LinkedIn-Ishan%20Nayak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-**Open to freelance work:** Android apps, PHP/MySQL backends, Telegram bots and payment gateway integration.
+---
 
-### What I work with
+### About me
+
+I'm an **Android and full-stack developer from Bhubaneswar, India**, and the founder of **IshanX Studio**.
+I build Android apps, backends, payment flows and Telegram bots, and I ship all of it **from my phone** with Termux and GitHub Actions. No laptop needed.
+
+> **Open to freelance work:** Android apps, PHP/MySQL backends, Telegram bots and payment gateway integration.
+
+### Tech I work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,php,mysql,py,nodejs,js,html,css,linux,bash,githubactions,git&perline=7" alt="Kotlin, Java, Android Studio, PHP, MySQL, Python, Node.js, JavaScript, HTML, CSS, Linux, Bash, GitHub Actions, Git" />
+</p>
+
 | Area | Tools |
 |---|---|
 | Android | Kotlin, Jetpack Compose, Java, Google Play Billing, AdMob |
@@ -15,24 +36,43 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 | Payments | UPI and Cashfree, gateway callbacks and webhooks |
 | DevOps | GitHub Actions CI/CD, Termux, Linux servers |
 
-### Things I've shipped
-- **WaveTune FM:** audio stories and novels app on Google Play, with a coins system, writer payouts and AI voices.
-- **Maa Mangala Tailors:** doorstep tailoring booking site with live order tracking. maamanglatailor.in
-- **Telegram bots:** media downloader and audio toolkit bots running on my own VPS.
-- **IshanX Studio:** my studio for apps, bots, hosting and payment services. ishanxstudio.in
-
 ### Open source
-My projects:
-- **playgram:** Google Play Console in Telegram: review replies, staged rollouts and crash guard. https://github.com/ISHANX007/playgram
-- **ship-from-phone:** build, sign and release Android apps using only your phone. https://github.com/ISHANX007/ship-from-phone
-- **ai-studio-to-apk:** turn a Google AI Studio app into a real Android APK, from your phone. https://github.com/ISHANX007/ai-studio-to-apk
-- **storecaster:** publish one APK or AAB to Google Play, Amazon, Samsung, Huawei, Indus Appstore and more. https://github.com/ISHANX007/storecaster
 
-Merged contributions:
-- **elimu.ai Filamu:** play icon on video covers. https://github.com/elimu-ai/filamu/pull/216
-- **Dex-Editor-Android:** safe save fix so a failed save can't break the dex file. https://github.com/developer-krushna/Dex-Editor-Android/pull/13
+**My projects** <sub>(updates itself every day)</sub>
 
-### Contact
-- Telegram: @ISHANX_OFFICIAL
-- LinkedIn: linkedin.com/in/ishan-nayak
-- Website: ishanxstudio.in
+<!--REPOS:START-->
+- **[playgram](https://github.com/ISHANX007/playgram):** Google Play Console in Telegram: review replies, staged rollouts and crash guard.
+- **[ship-from-phone](https://github.com/ISHANX007/ship-from-phone):** build, sign and release Android apps using only your phone.
+- **[ai-studio-to-apk](https://github.com/ISHANX007/ai-studio-to-apk):** turn a Google AI Studio app into a real Android APK, from your phone.
+<!--REPOS:END-->
+
+**Merged contributions** <sub>(updates itself every day)</sub>
+
+<!--OSS:START-->
+- **elimu-ai/filamu:** [play icon on video covers](https://github.com/elimu-ai/filamu/pull/216) (merged Dec 2026)
+- **developer-krushna/Dex-Editor-Android:** [safe save fix so a failed save can't break the dex file](https://github.com/developer-krushna/Dex-Editor-Android/pull/13) (merged Dec 2026)
+<!--OSS:END-->
+
+### Things I've shipped
+
+- **WaveTune FM:** audio stories and novels app on Google Play, with a coins system, writer payouts and AI voices.
+- **Maa Mangala Tailors:** doorstep tailoring booking site with live order tracking. [maamanglatailor.in](https://maamanglatailor.in)
+- **Telegram bots:** media downloader and audio toolkit bots running on my own VPS.
+- **IshanX Studio:** my studio for apps, bots, hosting and payment services. [ishanxstudio.in](https://ishanxstudio.in)
+
+### GitHub at a glance
+
+<p align="center">
+  <img src="assets/stats.svg" height="190" alt="GitHub stats" />
+  <img src="assets/langs.svg" height="190" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ISHANX007&theme=dark&background=0D1117&border=30363D&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=9BA4B5&dates=6E7681&hide_border=false" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="assets/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,45:7c3aed,100:0d1117&height=110&section=footer" width="100%" alt="" />
