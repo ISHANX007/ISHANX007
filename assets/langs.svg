@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="188" viewBox="0 0 340 188"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs><rect x="1" y="1" width="338" height="186" rx="14" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/><text x="24" y="38" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-weight="700" font-size="18" fill="#f97316">Top languages</text><text x="24" y="80" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" fill="#9ba4b5">Loading, the first update runs in about a minute.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="248" viewBox="0 0 340 248" role="img" aria-label="Top languages">
+<title>Top languages</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<style>
+  .t{font:700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#f97316}
+  .l{font:500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#9ba4b5}
+  .v{font:700 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#f0f6fc}
+  .s{font:500 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#6e7681}
+  .row{opacity:0;animation:in .6s ease forwards}
+  @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .bar{transform-box:fill-box;transform-origin:left;animation:grow 1.1s ease forwards}
+  @media (prefers-reduced-motion:reduce){.row,.bar{animation:none;opacity:1}}</style>
+<rect x="1" y="1" width="338" height="246" rx="14" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
+<text class="t" x="24" y="38">Top languages</text>
+<g class="row" style="animation-delay:0.00s"><text class="l" x="24" y="58">JavaScript</text><text class="l" x="316" y="58" text-anchor="end">86.6%</text>
+<rect x="24" y="64" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.20s" x="24" y="64" width="253" height="6" rx="3" fill="#f1e05a"/></g>
+<g class="row" style="animation-delay:0.10s"><text class="l" x="24" y="88">Python</text><text class="l" x="316" y="88" text-anchor="end">7.4%</text>
+<rect x="24" y="94" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.30s" x="24" y="94" width="22" height="6" rx="3" fill="#3572A5"/></g>
+<g class="row" style="animation-delay:0.20s"><text class="l" x="24" y="118">HTML</text><text class="l" x="316" y="118" text-anchor="end">3.9%</text>
+<rect x="24" y="124" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.40s" x="24" y="124" width="11" height="6" rx="3" fill="#e34c26"/></g>
+<g class="row" style="animation-delay:0.30s"><text class="l" x="24" y="148">Shell</text><text class="l" x="316" y="148" text-anchor="end">1.5%</text>
+<rect x="24" y="154" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.50s" x="24" y="154" width="4" height="6" rx="3" fill="#89e051"/></g>
+<g class="row" style="animation-delay:0.40s"><text class="l" x="24" y="178">Dockerfile</text><text class="l" x="316" y="178" text-anchor="end">0.5%</text>
+<rect x="24" y="184" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.60s" x="24" y="184" width="4" height="6" rx="3" fill="#f97316"/></g>
+<g class="row" style="animation-delay:0.50s"><text class="l" x="24" y="208">Kotlin</text><text class="l" x="316" y="208" text-anchor="end">0.1%</text>
+<rect x="24" y="214" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.70s" x="24" y="214" width="4" height="6" rx="3" fill="#A97BFF"/></g>
+</svg>

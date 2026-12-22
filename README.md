@@ -41,16 +41,19 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 **My projects** <sub>(updates itself every day)</sub>
 
 <!--REPOS:START-->
-- **[playgram](https://github.com/ISHANX007/playgram):** Google Play Console in Telegram: review replies, staged rollouts and crash guard.
-- **[ship-from-phone](https://github.com/ISHANX007/ship-from-phone):** build, sign and release Android apps using only your phone.
-- **[ai-studio-to-apk](https://github.com/ISHANX007/ai-studio-to-apk):** turn a Google AI Studio app into a real Android APK, from your phone.
+- **[ship-from-phone](https://github.com/ISHANX007/ship-from-phone):** Build, sign and release Android apps using only your phone (Termux + GitHub Actions). No laptop needed. (1 stars)
+- **[ai-studio-to-apk](https://github.com/ISHANX007/ai-studio-to-apk):** Turn your Google AI Studio app into a signed Android APK from your phone. Upload the ZIP, get the APK. Free, no laptop.
+- **[storecaster](https://github.com/ISHANX007/storecaster):** Publish one Android release to Google Play, Amazon Appstore, Samsung Galaxy Store, Huawei AppGallery, Indus Appstore, GitHub Releases and Telegram with one command. Zero dependencies, CLI and GitHub Action, runs on Termux.
+- **[playgram](https://github.com/ISHANX007/playgram):** Google Play Console in your Telegram: reply to reviews, control staged rollouts with buttons, a rollout autopilot and a crash guard that halts bad releases. Self-hosted, zero dependencies, runs on Termux.
+- **[wavetune-voice](https://github.com/ISHANX007/wavetune-voice):** No description yet
+- **[mastifm-go](https://github.com/ISHANX007/mastifm-go):** Masti FM
 <!--REPOS:END-->
 
 **Merged contributions** <sub>(updates itself every day)</sub>
 
 <!--OSS:START-->
-- **elimu-ai/filamu:** [play icon on video covers](https://github.com/elimu-ai/filamu/pull/216) (merged Dec 2026)
-- **developer-krushna/Dex-Editor-Android:** [safe save fix so a failed save can't break the dex file](https://github.com/developer-krushna/Dex-Editor-Android/pull/13) (merged Dec 2026)
+- **developer-krushna/Dex-Editor-Android:** [Fix: don't report Success or lose the dex when saving fails](https://github.com/developer-krushna/Dex-Editor-Android/pull/13) (merged Dec 2026)
+- **elimu-ai/filamu:** [feat(ui): add play icon overlay on video covers](https://github.com/elimu-ai/filamu/pull/216) (merged Dec 2026)
 <!--OSS:END-->
 
 ### Things I've shipped
