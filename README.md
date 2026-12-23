@@ -42,11 +42,11 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 
 <!--REPOS:START-->
 - **[ship-from-phone](https://github.com/ISHANX007/ship-from-phone):** Build, sign and release Android apps using only your phone (Termux + GitHub Actions). No laptop needed. (1 stars)
+- **[upigram](https://github.com/ISHANX007/upigram):** Accept UPI payments in a Telegram bot, verified automatically from your payment mails. Free, self-hosted PHP + SQLite for cPanel. No gateway, no fees.
 - **[ai-studio-to-apk](https://github.com/ISHANX007/ai-studio-to-apk):** Turn your Google AI Studio app into a signed Android APK from your phone. Upload the ZIP, get the APK. Free, no laptop.
 - **[storecaster](https://github.com/ISHANX007/storecaster):** Publish one Android release to Google Play, Amazon Appstore, Samsung Galaxy Store, Huawei AppGallery, Indus Appstore, GitHub Releases and Telegram with one command. Zero dependencies, CLI and GitHub Action, runs on Termux.
 - **[playgram](https://github.com/ISHANX007/playgram):** Google Play Console in your Telegram: reply to reviews, control staged rollouts with buttons, a rollout autopilot and a crash guard that halts bad releases. Self-hosted, zero dependencies, runs on Termux.
 - **[wavetune-voice](https://github.com/ISHANX007/wavetune-voice):** No description yet
-- **[mastifm-go](https://github.com/ISHANX007/mastifm-go):** Masti FM
 <!--REPOS:END-->
 
 **Merged contributions** <sub>(updates itself every day)</sub>

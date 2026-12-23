@@ -13,16 +13,16 @@
   @media (prefers-reduced-motion:reduce){.row,.bar{animation:none;opacity:1}}</style>
 <rect x="1" y="1" width="338" height="246" rx="14" fill="#0d1117" stroke="url(#g)" stroke-width="1.5"/>
 <text class="t" x="24" y="38">Top languages</text>
-<g class="row" style="animation-delay:0.00s"><text class="l" x="24" y="58">JavaScript</text><text class="l" x="316" y="58" text-anchor="end">86.6%</text>
-<rect x="24" y="64" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.20s" x="24" y="64" width="253" height="6" rx="3" fill="#f1e05a"/></g>
-<g class="row" style="animation-delay:0.10s"><text class="l" x="24" y="88">Python</text><text class="l" x="316" y="88" text-anchor="end">7.4%</text>
-<rect x="24" y="94" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.30s" x="24" y="94" width="22" height="6" rx="3" fill="#3572A5"/></g>
-<g class="row" style="animation-delay:0.20s"><text class="l" x="24" y="118">HTML</text><text class="l" x="316" y="118" text-anchor="end">3.9%</text>
-<rect x="24" y="124" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.40s" x="24" y="124" width="11" height="6" rx="3" fill="#e34c26"/></g>
-<g class="row" style="animation-delay:0.30s"><text class="l" x="24" y="148">Shell</text><text class="l" x="316" y="148" text-anchor="end">1.5%</text>
-<rect x="24" y="154" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.50s" x="24" y="154" width="4" height="6" rx="3" fill="#89e051"/></g>
-<g class="row" style="animation-delay:0.40s"><text class="l" x="24" y="178">Dockerfile</text><text class="l" x="316" y="178" text-anchor="end">0.5%</text>
-<rect x="24" y="184" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.60s" x="24" y="184" width="4" height="6" rx="3" fill="#f97316"/></g>
-<g class="row" style="animation-delay:0.50s"><text class="l" x="24" y="208">Kotlin</text><text class="l" x="316" y="208" text-anchor="end">0.1%</text>
-<rect x="24" y="214" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.70s" x="24" y="214" width="4" height="6" rx="3" fill="#A97BFF"/></g>
+<g class="row" style="animation-delay:0.00s"><text class="l" x="24" y="58">JavaScript</text><text class="l" x="316" y="58" text-anchor="end">53.0%</text>
+<rect x="24" y="64" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.20s" x="24" y="64" width="155" height="6" rx="3" fill="#f1e05a"/></g>
+<g class="row" style="animation-delay:0.10s"><text class="l" x="24" y="88">PHP</text><text class="l" x="316" y="88" text-anchor="end">35.9%</text>
+<rect x="24" y="94" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.30s" x="24" y="94" width="105" height="6" rx="3" fill="#4F5D95"/></g>
+<g class="row" style="animation-delay:0.20s"><text class="l" x="24" y="118">Python</text><text class="l" x="316" y="118" text-anchor="end">4.5%</text>
+<rect x="24" y="124" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.40s" x="24" y="124" width="13" height="6" rx="3" fill="#3572A5"/></g>
+<g class="row" style="animation-delay:0.30s"><text class="l" x="24" y="148">HTML</text><text class="l" x="316" y="148" text-anchor="end">2.4%</text>
+<rect x="24" y="154" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.50s" x="24" y="154" width="7" height="6" rx="3" fill="#e34c26"/></g>
+<g class="row" style="animation-delay:0.40s"><text class="l" x="24" y="178">CSS</text><text class="l" x="316" y="178" text-anchor="end">2.3%</text>
+<rect x="24" y="184" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.60s" x="24" y="184" width="7" height="6" rx="3" fill="#663399"/></g>
+<g class="row" style="animation-delay:0.50s"><text class="l" x="24" y="208">Shell</text><text class="l" x="316" y="208" text-anchor="end">1.5%</text>
+<rect x="24" y="214" width="292" height="6" rx="3" fill="#21262d"/><rect class="bar" style="animation-delay:0.70s" x="24" y="214" width="4" height="6" rx="3" fill="#89e051"/></g>
 </svg>
