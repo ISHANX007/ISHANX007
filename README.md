@@ -52,6 +52,7 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 **Merged contributions** <sub>(updates itself every day)</sub>
 
 <!--OSS:START-->
+- **mxsm/rocketmq-rust:** [[ISSUE #15852]📝Document the error returned by DefaultMappedFile for move_to_parent](https://github.com/mxsm/rocketmq-rust/pull/15891) (merged Dec 2026)
 - **developer-krushna/Dex-Editor-Android:** [Fix: don't report Success or lose the dex when saving fails](https://github.com/developer-krushna/Dex-Editor-Android/pull/13) (merged Dec 2026)
 - **elimu-ai/filamu:** [feat(ui): add play icon overlay on video covers](https://github.com/elimu-ai/filamu/pull/216) (merged Dec 2026)
 <!--OSS:END-->
