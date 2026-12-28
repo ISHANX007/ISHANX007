@@ -42,8 +42,8 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 
 <!--REPOS:START-->
 - **[ship-from-phone](https://github.com/ISHANX007/ship-from-phone):** Build, sign and release Android apps using only your phone (Termux + GitHub Actions). No laptop needed. (1 stars)
+- **[ai-studio-to-apk](https://github.com/ISHANX007/ai-studio-to-apk):** Turn your Google AI Studio app into a signed Android APK from your phone. Upload the ZIP, get the APK. Free, no laptop. (1 stars)
 - **[upigram](https://github.com/ISHANX007/upigram):** Accept UPI payments in a Telegram bot, verified automatically from your payment mails. Free, self-hosted PHP + SQLite for cPanel. No gateway, no fees.
-- **[ai-studio-to-apk](https://github.com/ISHANX007/ai-studio-to-apk):** Turn your Google AI Studio app into a signed Android APK from your phone. Upload the ZIP, get the APK. Free, no laptop.
 - **[storecaster](https://github.com/ISHANX007/storecaster):** Publish one Android release to Google Play, Amazon Appstore, Samsung Galaxy Store, Huawei AppGallery, Indus Appstore, GitHub Releases and Telegram with one command. Zero dependencies, CLI and GitHub Action, runs on Termux.
 - **[playgram](https://github.com/ISHANX007/playgram):** Google Play Console in your Telegram: reply to reviews, control staged rollouts with buttons, a rollout autopilot and a crash guard that halts bad releases. Self-hosted, zero dependencies, runs on Termux.
 - **[wavetune-voice](https://github.com/ISHANX007/wavetune-voice):** No description yet
@@ -52,12 +52,12 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 **Merged contributions** <sub>(updates itself every day)</sub>
 
 <!--OSS:START-->
+- **uutils/coreutils:** [printenv: exit with 2 on a write error](https://github.com/uutils/coreutils/pull/17833) (merged Dec 2026)
 - **elimu-ai/webapp:** [fix: replace two single quotes with double quotes during ePUB import](https://github.com/elimu-ai/webapp/pull/2535) (merged Dec 2026)
 - **elimu-ai/webapp:** [build: tag releases without the webapp- prefix](https://github.com/elimu-ai/webapp/pull/2533) (merged Dec 2026)
 - **elimu-ai/webapp:** [fix: treat semicolons like commas when extracting words](https://github.com/elimu-ai/webapp/pull/2534) (merged Dec 2026)
 - **elimu-ai/analytics:** [feat: exclude id column from CSV exports](https://github.com/elimu-ai/analytics/pull/535) (merged Dec 2026)
 - **mxsm/rocketmq-rust:** [[ISSUE #15852]📝Document the error returned by DefaultMappedFile for move_to_parent](https://github.com/mxsm/rocketmq-rust/pull/15891) (merged Dec 2026)
-- **developer-krushna/Dex-Editor-Android:** [Fix: don't report Success or lose the dex when saving fails](https://github.com/developer-krushna/Dex-Editor-Android/pull/13) (merged Dec 2026)
 <!--OSS:END-->
 
 ### Things I've shipped
