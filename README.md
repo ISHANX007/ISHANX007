@@ -52,12 +52,12 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 **Merged contributions** <sub>(updates itself every day)</sub>
 
 <!--OSS:START-->
+- **fluent/fluent-plugin-opensearch:** [Accept a JSON array or a YAML list in remove_keys](https://github.com/fluent/fluent-plugin-opensearch/pull/238) (merged Dec 2026)
+- **vlang/v:** [math.big: fail on the factorial of a negative integer](https://github.com/vlang/v/pull/38714) (merged Dec 2026)
 - **uutils/coreutils:** [printenv: exit with 2 on a write error](https://github.com/uutils/coreutils/pull/17833) (merged Dec 2026)
 - **elimu-ai/webapp:** [fix: replace two single quotes with double quotes during ePUB import](https://github.com/elimu-ai/webapp/pull/2535) (merged Dec 2026)
 - **elimu-ai/webapp:** [build: tag releases without the webapp- prefix](https://github.com/elimu-ai/webapp/pull/2533) (merged Dec 2026)
 - **elimu-ai/webapp:** [fix: treat semicolons like commas when extracting words](https://github.com/elimu-ai/webapp/pull/2534) (merged Dec 2026)
-- **elimu-ai/analytics:** [feat: exclude id column from CSV exports](https://github.com/elimu-ai/analytics/pull/535) (merged Dec 2026)
-- **mxsm/rocketmq-rust:** [[ISSUE #15852]📝Document the error returned by DefaultMappedFile for move_to_parent](https://github.com/mxsm/rocketmq-rust/pull/15891) (merged Dec 2026)
 <!--OSS:END-->
 
 ### Things I've shipped
