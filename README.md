@@ -53,11 +53,11 @@ I build Android apps, backends, payment flows and Telegram bots, and I ship all 
 
 <!--OSS:START-->
 - **fluent/fluentd:** [in_http: return 403 instead of closing the connection when cors_allow_origins has null](https://github.com/fluent/fluentd/pull/5895) (merged Dec 2026)
+- **LearningCircuit/local-deep-research:** [Document the Add from Library endpoints in the collection API table](https://github.com/LearningCircuit/local-deep-research/pull/12553) (merged Dec 2026)
 - **fluent/fluent-plugin-opensearch:** [Accept a JSON array or a YAML list in remove_keys](https://github.com/fluent/fluent-plugin-opensearch/pull/238) (merged Dec 2026)
 - **vlang/v:** [math.big: fail on the factorial of a negative integer](https://github.com/vlang/v/pull/38714) (merged Dec 2026)
 - **uutils/coreutils:** [printenv: exit with 2 on a write error](https://github.com/uutils/coreutils/pull/17833) (merged Dec 2026)
 - **elimu-ai/webapp:** [fix: replace two single quotes with double quotes during ePUB import](https://github.com/elimu-ai/webapp/pull/2535) (merged Dec 2026)
-- **elimu-ai/webapp:** [build: tag releases without the webapp- prefix](https://github.com/elimu-ai/webapp/pull/2533) (merged Dec 2026)
 <!--OSS:END-->
 
 ### Things I've shipped
